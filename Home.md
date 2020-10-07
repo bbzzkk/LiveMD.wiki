@@ -1,4 +1,4 @@
-# Dessert101🍰
+# 🔴 Live MD 
 
 > Dessert101은 카페 사장님들의 고민을 덜어주는 **디저트 도매 플랫폼**입니다.
 
@@ -10,17 +10,17 @@
 
 ## Rules
 
-- [그라운드 룰](https://github.com/HappyNewEar/Dessert101/wiki/01.-Ground-Rules)
-- [스크럼 규칙](https://github.com/HappyNewEar/Dessert101/wiki/02.-Scrum-Rules)
-- [Git flow 와 CI/CD](https://github.com/HappyNewEar/Dessert101/wiki/03.-Git-Flows-&-CI-CD)
+- [그라운드 룰]()
+- [스크럼 규칙]()
+- [Git flow 와 CI/CD]()
 
 ## Style Guides
 
-- [커밋 스타일 가이드](https://github.com/HappyNewEar/Dessert101/wiki/04.-Git-Commit-Message-Style-Guide)
-- [이슈 템플릿](https://github.com/HappyNewEar/Dessert101/wiki/05.-Issue-Template)
-- [풀리퀘스트 템플릿](https://github.com/HappyNewEar/Dessert101/wiki/06.-PR-Template)
-- [스크럼 템플릿](https://github.com/HappyNewEar/Dessert101/wiki/07.-Scrum-Template)
-- [wrap-up 템플릿](https://github.com/HappyNewEar/Dessert101/wiki/08.-Wrap-Up-Template)
+- [커밋 스타일 가이드]()
+- [이슈 템플릿]()
+- [풀리퀘스트 템플릿]()
+- [스크럼 템플릿]()
+- [wrap-up 템플릿]()
 
 ## Meeting Logs
 
@@ -35,13 +35,22 @@
 
 #### General Meeting Logs
 
-- [기획회의_2020.08.29 1차](https://github.com/HappyNewEar/Dessert101/issues/1)
+- [기획회의_2020.09.22 1차]()
 
-- [기획회의_2020.08.30 2차]()
+- [기획회의_2020.09.24 2차]()
 
+- [기획회의_2020.09.28 3차]()
+
+- [기획회의_2020.10.02 4차]()
   
+- [기획회의_2020.10.02 5차]()
 
-## [Daily Scrum](https://github.com/bbzzkk/Dessert101/wiki/Daily-Scrum) & Wrap-up
+- [기획회의_2020.10.05 6차]()
+
+- [기획회의_2020.10.07 7차]()
+
+
+## [Daily Scrum]() & Wrap-up
 
 | date       | scrum     | wrap-up   |
 | ---------- | --------- | --------- |
