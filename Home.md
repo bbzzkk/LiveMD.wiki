@@ -45,8 +45,8 @@
   
 - [기획회의_2020.10.05 5차](https://github.com/bbzzkk/livemd/issues/15)
 
-- [기획회의_2020.10.07 7차]()
-
+#### Mentoring Feedback Logs
+- [멘토링 피드백_2020.10.09 1차](https://github.com/bbzzkk/LiveMD/issues/16)
 
 ## [Daily Scrum]() & Wrap-up
 
