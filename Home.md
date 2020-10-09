@@ -43,7 +43,7 @@
 
 - [기획회의_2020.10.02 4차](https://github.com/bbzzkk/livemd/issues/14)
   
-- [기획회의_2020.10.02 5차](https://github.com/bbzzkk/livemd/issues/15)
+- [기획회의_2020.10.05 5차](https://github.com/bbzzkk/livemd/issues/15)
 
 - [기획회의_2020.10.07 7차]()
 
