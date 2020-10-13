@@ -48,9 +48,9 @@
 #### Mentoring Feedback Logs
 - [멘토링 피드백_2020.10.09 1차](https://github.com/bbzzkk/LiveMD/issues/16)
 
-## [Daily Scrum]() & Wrap-up
+## Daily Scrum & Wrap-up
 
 | date       | scrum     | wrap-up   |
 | ---------- | --------- | --------- |
-| 2020/00/00 | [🔥Link]() | [🎁Link]() |
+| 2020/00/00 | [🔥Link]() | [🎁Link](https://github.com/bbzzkk/LiveMD/wiki/10.-Daily-Wrap-up# 2020년 10월 13일을 마무리 짓고) |
 |            |           |           |
