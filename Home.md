@@ -52,5 +52,5 @@
 
 | date       | scrum     | wrap-up   |
 | ---------- | --------- | --------- |
-| 2020/00/00 | [🔥Link]() | [🎁Link](https://github.com/bbzzkk/LiveMD/wiki/10.-Daily-Wrap-up# 2020년 10월 13일을 마무리 짓고) |
+| 2020/10/13 | [🔥Link]() | [🎁Link](https://github.com/bbzzkk/LiveMD/wiki/10.-Daily-Wrap-up#2020년-10월-13일을-마무리-짓고) |
 |            |           |           |
