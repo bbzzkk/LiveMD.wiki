@@ -55,3 +55,4 @@
 | 2020/10/13 | []() | [🎁Link](https://github.com/bbzzkk/LiveMD/wiki/10.-Daily-Wrap-up#2020년-10월-13일을-마무리-짓고) |
 | 2020/10/14 | [🔥Link](https://github.com/bbzzkk/LiveMD/wiki/09.-Daily-Scrum#daily-scrum-20201014) | [🎁Link](https://github.com/bbzzkk/LiveMD/wiki/10.-Daily-Wrap-up#2020년-10월-14일을-마무리-짓고) |
 | 2020/10/15 | [🔥Link](https://github.com/bbzzkk/LiveMD/wiki/09.-Daily-Scrum#daily-scrum-20201015) | [🎁Link](https://github.com/bbzzkk/LiveMD/wiki/10.-Daily-Wrap-up#2020년-10월-15일을-마무리-짓고) |
+| 2020/10/16 | [🔥Link](https://github.com/bbzzkk/LiveMD/wiki/09.-Daily-Scrum#daily-scrum-20201016) | [🎁Link](https://github.com/bbzzkk/LiveMD/wiki/10.-Daily-Wrap-up#2020년-10월-16일을-마무리-짓고) |
