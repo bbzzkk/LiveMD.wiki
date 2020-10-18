@@ -11,12 +11,16 @@
   - [GIt flow 와 CI/CD](https://github.com/bbzzkk/livemd/wiki/03.-Git-Flows-&-CI-CD)
 - Style Guides
   - [커밋 스타일 가이드](https://github.com/bbzzkk/livemd/wiki/04.-Git-Commit-Message-Style-Guide)
-  - [이슈 템플릿](https://github.com/bbzzkk/livemd/wiki/05.-Issue-Template)
-  - [풀리퀘스트 템플릿](https://github.com/bbzzkk/livemd/wiki/06.-PR-Template)
-  - [스크럼 템플릿](https://github.com/bbzzkk/livemd/wiki/07.-Scrum-Template)
-  - [wrap-up 템플릿](https://github.com/bbzzkk/livemd/wiki/08.-Wrap-Up-Template)
+  - [브랜치명 스타일 가이드](https://github.com/bbzzkk/livemd/wiki/05.-Git-Branch-Style-Guide)
+  - [이슈 템플릿](https://github.com/bbzzkk/livemd/wiki/06.-Issue-Template)
+  - [풀리퀘스트 템플릿](https://github.com/bbzzkk/livemd/wiki/07.-PR-Template)
+  - [스크럼 템플릿](https://github.com/bbzzkk/livemd/wiki/08.-Scrum-Template)
+  - [wrap-up 템플릿](https://github.com/bbzzkk/livemd/wiki/09.-Wrap-Up-Template)
+  - [스프린트 템플릿](https://github.com/bbzzkk/livemd/wiki/10.-Sprint-Template)
+  
+- Sprint Logs
+  - [스프린트_1주차](https://github.com/bbzzkk/livemd/wiki/sprint-logs/1w-Sprint)
 
-- Sprint Meeting Logs
-  - [스프린트_1주차](#)
 
 - [Daily Scrum & Wrap-up](https://github.com/bbzzkk/LiveMD/wiki#daily-scrum--wrap-up)
+
