@@ -22,7 +22,7 @@
 - [풀리퀘스트 템플릿](https://github.com/bbzzkk/livemd/wiki/07.-PR-Template)
 - [스크럼 템플릿](https://github.com/bbzzkk/livemd/wiki/08.-Scrum-Template)
 - [wrap-up 템플릿](https://github.com/bbzzkk/livemd/wiki/09.-Wrap-Up-Template)
-- [스프린트 Retrospectives 템플릿](https://github.com/bbzzkk/livemd/wiki/10.-Sprint-Retrospective-Template)
+- [스프린트 템플릿](https://github.com/bbzzkk/livemd/wiki/10.-Sprint-Template)
 
 ## Meeting Logs
 
@@ -30,7 +30,7 @@
 
 | week  | 회의         | 회고      |
 | ----- | ------------ | --------- |
-| 1주차 | [👨‍👨‍👧‍👧Link](https://github.com/bbzzkk/livemd/wiki/sprint-logs/1w-Sprint#스프린트-회의-로그) | [🧐Link](https://github.com/bbzzkk/livemd/wiki/sprint-logs/1w-Sprint#스프린트-회고-로그) |
+| 1주차 | [👨‍👨‍👧‍👧Link](https://github.com/bbzzkk/livemd/wiki/1w-Sprint#스프린트-회의-로그) | [🧐Link](https://github.com/bbzzkk/livemd/wiki/1w-Sprint#스프린트-회고-로그) |
 | 2주차 | [👨‍👨‍👧‍👧Link]() | [🧐Link]() |
 | 3주차 | [👨‍👨‍👧‍👧Link]() | [🧐Link]() |
 | 4주차 | [👨‍👨‍👧‍👧Link]() | -         |
