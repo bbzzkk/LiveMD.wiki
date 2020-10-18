@@ -30,7 +30,7 @@
 
 | week  | 회의         | 회고      |
 | ----- | ------------ | --------- |
-| 1주차 | [👨‍👨‍👧‍👧Link](https://github.com/bbzzkk/livemd/wiki/1w-Sprint#스프린트-회의-로그) | [🧐Link](https://github.com/bbzzkk/livemd/wiki/1w-Sprint#스프린트-회고-로그) |
+| 1주차 | [👨‍👨‍👧‍👧Link](https://github.com/bbzzkk/livemd/wiki/Week1-Sprint#스프린트-회의-로그) | [🧐Link](https://github.com/bbzzkk/livemd/wiki/Week1-Sprint#스프린트-회고-로그) |
 | 2주차 | [👨‍👨‍👧‍👧Link]() | [🧐Link]() |
 | 3주차 | [👨‍👨‍👧‍👧Link]() | [🧐Link]() |
 | 4주차 | [👨‍👨‍👧‍👧Link]() | -         |

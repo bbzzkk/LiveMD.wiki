@@ -19,7 +19,7 @@
   - [스프린트 템플릿](https://github.com/bbzzkk/livemd/wiki/10.-Sprint-Template)
   
 - Sprint Logs
-  - [스프린트_1주차](https://github.com/bbzzkk/livemd/wiki/1w-Sprint)
+  - [스프린트_1주차](https://github.com/bbzzkk/livemd/wiki/Week1-Sprint)
 
 
 - [Daily Scrum & Wrap-up](https://github.com/bbzzkk/LiveMD/wiki#daily-scrum--wrap-up)
