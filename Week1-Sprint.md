@@ -28,6 +28,8 @@
 - 이연주
   - express와 react를 연동하는 것을 복습했다 오랜만이야..
   - websocket 동작방식과 express의 socket.io를 사용하여 실시간 채팅 프로그램을 만들었는데 재밌었다ㅎ
+  - 팀원 추가 시나리오에 따라 team과 user 스키마 설계 아이디어를 생각하기가 까다로웠다. user 테이블은 LiveMD을 이용하기 위해 한 번이라도 로그인한 사용자 정보만 관리한다. 팀 초대 시 그 정보는 user_team에 기록된다. 여기서 user_team 테이블과 user 테이블과 관계를 지어 두었을 때, 초대한 팀원이 등록되지 않은 사람일 경우 그 관계가 깨진다. 이를 해결하기 위해 user_email 테이블을 두어 user테이블과 user_team이 이를 참조하도록 하여 관계가 깨지지 않게 해두었다. 저희는 RDB의 어려움이 해결되지 않을 경우 NoSQL로 바꾸어 설계의 어려움을 해소할 것도 감안하고 있다.
+  - 모듈 프로젝트에서 git flow에 따라 브랜치 develop를 develop_front, develop_back으로 나누어 진행했다. client 폴더에서  favicon 등 head 정보를 바꾸고 브랜치 release에 조심성없이 commit하고 push했다. 이를 해결하기 위해 1) sparseCheckout, git pull 2)git rebase 3)git reset, git checkout origin/release -- client/public 으로 해결했다.  2)했을 때 커밋이 다 바껴서 reflog로 이전 커밋으로 돌아가는 방식으로 해결했다. 하마터면 큰일날뻔! 하지만 branch를 이제 develop 하나로 쓰기 해서 필요없긴 하지만 좋은 경험했다~ 
 
 - 정소영
   - 충분히 속도감 있게 빨리 할 수 있었던 task들을 질질 끌었던 것 같다. 선택과 집중을 하자~!
@@ -47,10 +49,6 @@
 
 - 이연주
   - 오프라인으로 스크럼 회의를 통해 화면설계, 기술조사를 하면서 모든 팀원들이 적극적으로 참여해서 좋았다. 가장 좋았던 점은 Jira가 다소 복잡했지만 분업하여 공유함으로써 프로젝트에 빠르게 적용할 수 있었던 것이다. 
-
-  - 팀원 추가 시나리오에 따라 team과 user 스키마 설계 아이디어를 생각하기가 까다로웠다. user 테이블은 LiveMD을 이용하기 위해 한 번이라도 로그인한 사용자 정보만 관리한다. 팀 초대 시 그 정보는 user_team에 기록된다. 여기서 user_team 테이블과 user 테이블과 관계를 지어 두었을 때, 초대한 팀원이 등록되지 않은 사람일 경우 그 관계가 깨진다. 이를 해결하기 위해 user_email 테이블을 두어 user테이블과 user_team이 이를 참조하도록 하여 관계가 깨지지 않게 해두었다. 저희는 RDB의 어려움이 해결되지 않을 경우 NoSQL로 바꾸어 설계의 어려움을 해소할 것도 감안하고 있다.
-  
-  - 모듈 프로젝트에서 git flow에 따라 브랜치 develop를 develop_front, develop_back으로 나누어 진행했다. client 폴더에서  favicon 등 head 정보를 바꾸고 브랜치 release에 조심성없이 commit하고 push했다. 이를 해결하기 위해 1) sparseCheckout, git pull 2)git rebase 3)git reset, git checkout origin/release -- client/public 으로 해결했다.  2)했을 때 커밋이 다 바껴서 reflog로 이전 커밋으로 돌아가는 방식으로 해결했다. 하마터면 큰일날뻔! 하지만 branch를 이제 develop 하나로 쓰기 해서 필요없긴 하지만 좋은 경험했다~ 
 
 - 정소영
   - 스크럼, wrap-up 등 규칙을 정해서 체계를 갖추게 되어 책임감이 생겼다.
