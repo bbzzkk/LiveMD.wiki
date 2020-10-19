@@ -10,8 +10,8 @@
 
 ## Rules
 
-- [그라운드 룰](https://github.com/bbzzkk/livemd/wiki/01.-Ground-Rules)
-- [스크럼 규칙](https://github.com/bbzzkk/livemd/wiki/02.-Scrum-Rules)
+- [그라운드 룰](https://github.com/bbzzkk/livemd/wiki/02.-Ground-Rules)
+- [스크럼 규칙](https://github.com/bbzzkk/livemd/wiki/01.-Scrum-Rules)
 - [Git flow 와 CI/CD](https://github.com/bbzzkk/livemd/wiki/03.-Git-Flows-&-CI-CD)
 
 ## Style Guides

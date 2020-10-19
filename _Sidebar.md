@@ -6,8 +6,8 @@
   - 제품백로그
 
 - Rules
-  - [그라운드 룰](https://github.com/bbzzkk/livemd/wiki/01.-Ground-Rules)
-  - [스크럼 규칙](https://github.com/bbzzkk/livemd/wiki/02.-Scrum-Rules)
+  - [그라운드 룰](https://github.com/bbzzkk/livemd/wiki/02.-Ground-Rules)
+  - [스크럼 규칙](https://github.com/bbzzkk/livemd/wiki/01.-Scrum-Rules)
   - [GIt flow 와 CI/CD](https://github.com/bbzzkk/livemd/wiki/03.-Git-Flows-&-CI-CD)
 - Style Guides
   - [커밋 스타일 가이드](https://github.com/bbzzkk/livemd/wiki/04.-Git-Commit-Message-Style-Guide)
