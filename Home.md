@@ -31,7 +31,7 @@
 | week  | 회의         | 회고      |
 | ----- | ------------ | --------- |
 | 1주차 | [👨‍👨‍👧‍👧Link](https://github.com/bbzzkk/livemd/wiki/Week1-Sprint#스프린트-회의-로그) | [🧐Link](https://github.com/bbzzkk/livemd/wiki/Week1-Sprint#스프린트-회고-로그) |
-| 2주차 | [👨‍👨‍👧‍👧Link](https://github.com/bbzzkk/livemd/wiki/Week2-Sprint#스프린트-회의-로그) | [🧐Link]() |
+| 2주차 | [👨‍👨‍👧‍👧Link](https://github.com/bbzzkk/livemd/wiki/Week2-Sprint#스프린트-회의-로그) | [🧐Link](https://github.com/bbzzkk/livemd/wiki/Week2-Sprint#스프린트-회고-로그) |
 
 #### Plan & Design Meeting Logs
 
@@ -59,3 +59,7 @@
 | 2020/10/16 | [🔥Link](https://github.com/bbzzkk/LiveMD/wiki/11.-Daily-Scrum#daily-scrum-20201016) | [🎁Link](https://github.com/bbzzkk/LiveMD/wiki/12.-Daily-Wrap-up#2020년-10월-16일을-마무리-짓고) |
 | 2020/10/17 | [🔥Link](https://github.com/bbzzkk/LiveMD/wiki/11.-Daily-Scrum#daily-scrum-20201017) | [🎁Link](https://github.com/bbzzkk/LiveMD/wiki/12.-Daily-Wrap-up#2020년-10월-17일을-마무리-짓고) |
 | 2020/10/19 | [🔥Link](https://github.com/bbzzkk/LiveMD/wiki/11.-Daily-Scrum#daily-scrum-20201019) | [🎁Link](https://github.com/bbzzkk/LiveMD/wiki/12.-Daily-Wrap-up#2020년-10월-19일을-마무리-짓고) |
+| 2020/10/20 | [🔥Link](https://github.com/bbzzkk/LiveMD/wiki/11.-Daily-Scrum#daily-scrum-20201020) | [🎁Link](https://github.com/bbzzkk/LiveMD/wiki/12.-Daily-Wrap-up#2020년-10월-20일을-마무리-짓고) |
+| 2020/10/21 | [🔥Link](https://github.com/bbzzkk/LiveMD/wiki/11.-Daily-Scrum#daily-scrum-20201021) | []() |
+| 2020/10/23 | | [🎁Link](https://github.com/bbzzkk/LiveMD/wiki/12.-Daily-Wrap-up#2020년-10월-23일을-마무리-짓고) |
+| 2020/10/25 | [🔥Link](https://github.com/bbzzkk/LiveMD/wiki/11.-Daily-Scrum#daily-scrum-20201025) | []() |
