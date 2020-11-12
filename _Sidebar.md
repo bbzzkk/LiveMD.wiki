@@ -4,11 +4,13 @@
   - 기획제안서
   - 화면기획서
   - 제품백로그
+  - [아키텍처](https://github.com/bbzzkk/livemd/wiki/13.-Architecture)
 
 - Rules
   - [그라운드 룰](https://github.com/bbzzkk/livemd/wiki/02.-Ground-Rules)
   - [스크럼 규칙](https://github.com/bbzzkk/livemd/wiki/01.-Scrum-Rules)
   - [GIt flow 와 CI/CD](https://github.com/bbzzkk/livemd/wiki/03.-Git-Flows-&-CI-CD)
+
 - Style Guides
   - [커밋 스타일 가이드](https://github.com/bbzzkk/livemd/wiki/04.-Git-Commit-Message-Style-Guide)
   - [브랜치명 스타일 가이드](https://github.com/bbzzkk/livemd/wiki/05.-Git-Branch-Style-Guide)
@@ -23,6 +25,5 @@
   - [스프린트_2주차](https://github.com/bbzzkk/livemd/wiki/Week2-Sprint)
   - [스프린트_3주차](https://github.com/bbzzkk/livemd/wiki/Week3-Sprint)
 
-
-- [Daily Scrum & Wrap-up](https://github.com/bbzzkk/LiveMD/wiki#daily-scrum--wrap-up)
+- [Daily Scrum & Wrap-up Logs](https://github.com/bbzzkk/LiveMD/wiki#daily-scrum--wrap-up)
 
