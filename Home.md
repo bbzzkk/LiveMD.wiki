@@ -44,7 +44,7 @@
 | 1주차 | [👨‍👨‍👧‍👧Link](https://github.com/bbzzkk/livemd/wiki/Week1-Sprint#스프린트-회의-로그) | [🧐Link](https://github.com/bbzzkk/livemd/wiki/Week1-Sprint#스프린트-회고-로그) |
 | 2주차 | [👨‍👨‍👧‍👧Link](https://github.com/bbzzkk/livemd/wiki/Week2-Sprint#스프린트-회의-로그) | [🧐Link](https://github.com/bbzzkk/livemd/wiki/Week2-Sprint#스프린트-회고-로그) |
 | 3주차 | [👨‍👨‍👧‍👧Link](https://github.com/bbzzkk/livemd/wiki/Week3-Sprint#스프린트-회의-로그) | [🧐Link](https://github.com/bbzzkk/livemd/wiki/Week3-Sprint#스프린트-회고-로그) |
-| 주차 | [👨‍👨‍👧‍👧Link](https://github.com/bbzzkk/livemd/wiki/Week4-Sprint#스프린트-회의-로그) | [🧐Link](https://github.com/bbzzkk/livemd/wiki/Week4-Sprint#스프린트-회고-로그) |
+| 4주차 | [👨‍👨‍👧‍👧Link](https://github.com/bbzzkk/livemd/wiki/Week4-Sprint#스프린트-회의-로그) | [🧐Link](https://github.com/bbzzkk/livemd/wiki/Week4-Sprint#스프린트-회고-로그) |
 
 #### Plan & Design Meeting Logs
 
