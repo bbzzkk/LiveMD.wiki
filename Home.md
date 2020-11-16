@@ -27,9 +27,15 @@
 
 ## Meeting Logs
 
+#### Why Logs
+이번 프로젝트 기획 및 개발하면서 했던 `왜 이걸 선택해서 프로젝트에 적용했는지` 이런 크고 작은 고민들을 기록했습니다 🤩
+- [Why Log](https://github.com/bbzzkk/livemd/wiki/14.-Why-log)
+
 
 #### Architecture Logs
-- [LiveMD 1차 아키텍처](https://github.com/bbzzkk/livemd/wiki/13.-Architecture#LiveMD-1차-아키텍처)
+- [1차 아키텍처](https://github.com/bbzzkk/livemd/wiki/13.-Architecture#LiveMD-1차-아키텍처)
+- [2차 아키텍처](https://github.com/bbzzkk/livemd/wiki/13.-Architecture#LiveMD-2차-아키텍처)
+
 
 #### Sprint Meeting Logs
 
@@ -54,7 +60,10 @@
 
 #### Mentoring Feedback Logs
 
-- [멘토링 피드백_2020.10.09 1차](https://github.com/bbzzkk/LiveMD/issues/16)
+- [기획발표 멘토링 2020.10.09](https://github.com/bbzzkk/LiveMD/wiki/15.-Feedback-log#2020.10.09-기획발표)
+
+- [중간발표 멘토링 2020.11.14](https://github.com/bbzzkk/LiveMD/wiki/15.-Feedback-log#2020.11.14-중간발표)
+
 
 ## Daily Scrum & Wrap-up
 
