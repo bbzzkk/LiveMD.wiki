@@ -33,8 +33,10 @@
 
 
 #### Architecture Logs
-- [1차 아키텍처](https://github.com/bbzzkk/livemd/wiki/13.-Architecture#LiveMD-1차-아키텍처)
-- [2차 아키텍처](https://github.com/bbzzkk/livemd/wiki/13.-Architecture#LiveMD-2차-아키텍처)
+- [1차 아키텍처](https://github.com/bbzzkk/livemd/wiki/13.-Architecture#1차-아키텍처)
+- [2차 아키텍처](https://github.com/bbzzkk/livemd/wiki/13.-Architecture#2차-아키텍처)
+- [3차 아키텍처](https://github.com/bbzzkk/livemd/wiki/13.-Architecture#3차-아키텍처)
+- [4차 아키텍처](https://github.com/bbzzkk/livemd/wiki/13.-Architecture#4차-아키텍처)
 
 
 #### Sprint Meeting Logs
