@@ -27,4 +27,4 @@
 
 - [Why Log](https://github.com/bbzzkk/livemd/wiki/14.-Why-log)
 
-- [Sprint Logs](https://github.com/bbzzkk/LiveMD/wiki16.-Sprint-log)
+- [Sprint Logs](https://github.com/bbzzkk/LiveMD/wiki/16.-Sprint-log)
