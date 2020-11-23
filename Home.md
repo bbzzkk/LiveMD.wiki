@@ -97,6 +97,9 @@
 | 2020/11/12 | [🔥Link](https://github.com/bbzzkk/LiveMD/wiki/11.-Daily-Scrum#daily-scrum-20201112) | [🎁Link](https://github.com/bbzzkk/LiveMD/wiki/12.-Daily-Wrap-up#2020년-11월-12일을-마무리-짓고) |
 | 2020/11/16 | [🔥Link](https://github.com/bbzzkk/LiveMD/wiki/11.-Daily-Scrum#daily-scrum-20201116) | [🎁Link](https://github.com/bbzzkk/LiveMD/wiki/12.-Daily-Wrap-up#2020년-11월-16일을-마무리-짓고) |
 | 2020/11/17 | [🔥Link](https://github.com/bbzzkk/LiveMD/wiki/11.-Daily-Scrum#daily-scrum-20201117) | [🎁Link](https://github.com/bbzzkk/LiveMD/wiki/12.-Daily-Wrap-up#2020년-11월-17일을-마무리-짓고) |
+| 2020/11/18 | [🔥Link](https://github.com/bbzzkk/LiveMD/wiki/11.-Daily-Scrum#daily-scrum-20201118) | [🎁Link](https://github.com/bbzzkk/LiveMD/wiki/12.-Daily-Wrap-up#2020년-11월-18일을-마무리-짓고) |
+| 2020/11/19 | [🔥Link](https://github.com/bbzzkk/LiveMD/wiki/11.-Daily-Scrum#daily-scrum-20201119) | [🎁Link](https://github.com/bbzzkk/LiveMD/wiki/12.-Daily-Wrap-up#2020년-11월-19일을-마무리-짓고) |
+| 2020/11/20 | [🔥Link](https://github.com/bbzzkk/LiveMD/wiki/11.-Daily-Scrum#daily-scrum-20201120) | [🎁Link](https://github.com/bbzzkk/LiveMD/wiki/12.-Daily-Wrap-up#2020년-11월-20일을-마무리-짓고) |
 
 
 
