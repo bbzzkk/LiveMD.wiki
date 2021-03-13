@@ -7,17 +7,17 @@
 <details>
     <summary>📌 Planning</summary>
     
-- [화면기획서](https://github.com/kwak-bs/livemd/wiki/18.-Screen-Plan)
+- [화면기획서](https://github.com/bbzzkk/livemd/wiki/18.-Screen-Plan)
 - 기획제안서(예정)
 - 제품백로그(예정)
-- [API 명세서(깃북)](https://github.com/kwak-bs/livemd/wiki/19-API-Specification)
+- [API 명세서(깃북)](https://github.com/bbzzkk/livemd/wiki/19-API-Specification)
 </details>
 
 <details>
     <summary>📃 Summary</summary>
     
 - [아키텍처](https://github.com/bbzzkk/livemd/wiki/13.-Architecture)
-- [실행 화면](https://github.com/kwak-bs/livemd/wiki/17.-Run-Screen)
+- [실행 화면](https://github.com/bbzzkk/livemd/wiki/17.-Run-Screen)
 - [기술 스택]()
 - [Why Log](https://github.com/bbzzkk/livemd/wiki/14.-Why-log)
 - [Feed Back Log](https://github.com/bbzzkk/LiveMD/wiki/15.-Feedback-log)
