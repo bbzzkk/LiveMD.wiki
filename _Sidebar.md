@@ -9,7 +9,7 @@
     
 - [화면기획서](https://github.com/bbzzkk/livemd/wiki/18.-Screen-Plan)
 - 기획제안서(예정)
-- 제품백로그(예정)
+- [요구사항 정의서](https://github.com/bbzzkk/livemd/wiki/20.-Requirements-definition)
 - [API 명세서(깃북)](https://github.com/bbzzkk/livemd/wiki/19-API-Specification)
 </details>
 
@@ -18,7 +18,7 @@
     
 - [아키텍처](https://github.com/bbzzkk/livemd/wiki/13.-Architecture)
 - [실행 화면](https://github.com/bbzzkk/livemd/wiki/17.-Run-Screen)
-- [요구사항 정의서](https://github.com/bbzzkk/livemd/wiki/20.-Requirements-definition)
+- [기술스택](https://github.com/bbzzkk/livemd/wiki/21.-Tech-stack)
 - [Why Log](https://github.com/bbzzkk/livemd/wiki/14.-Why-log)
 - [Feed Back Log](https://github.com/bbzzkk/LiveMD/wiki/15.-Feedback-log)
 </details>
