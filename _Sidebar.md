@@ -18,7 +18,7 @@
     
 - [아키텍처](https://github.com/bbzzkk/livemd/wiki/13.-Architecture)
 - [실행 화면](https://github.com/bbzzkk/livemd/wiki/17.-Run-Screen)
-- [기술스택](https://github.com/bbzzkk/livemd/wiki/21.-Tech-stack)
+- 기술스택(예정)
 - [Why Log](https://github.com/bbzzkk/livemd/wiki/14.-Why-log)
 - [Feed Back Log](https://github.com/bbzzkk/LiveMD/wiki/15.-Feedback-log)
 </details>
