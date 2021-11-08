@@ -28,7 +28,7 @@
 >
 
 ## 👨🏻‍💻 참여자
-|  🐬 FE  |  🐬 FE  |  🐹 BE  |  🐹 BE  |  🐇 DevOps  |
+|  🐬 FE  |  🐬 FE  |  🐹 BE  |  🐹 BE  |  🐇 BE/DevOps  |
 | :------------: | :------------: | :------------: | :------------: | :------------: |
 |  <img src="https://github.com/kwak-bs/LiveMD/raw/master/images/teams/kwak-bs.jpg"  width="100px;" height="100px;" alt="kwak-bs"/>  |  <img src="https://github.com/kwak-bs/LiveMD/raw/master/images/teams/jswwW.png"  width="100px;" height="100px;" alt="JSWww"/>  |  <img src="https://avatars1.githubusercontent.com/u/52230415?s=460&u=852ba27b7a01fb17c1e955ea890b8a0931eee213&v=4"  width="100px;" height="100px;" alt="Joylish"/>  |  <img src="https://github.com/kwak-bs/LiveMD/raw/master/images/teams/soyoung.jpg"  width="100px;" height="100px;" alt="soyoung-Jung"/>  |  <img src="https://avatars1.githubusercontent.com/u/26705587?s=460&u=d538dcfbd12ccfdd4319b6ca22e855e98c4e24c7&v=4"  width="100px;" height="100px;" alt="hataerin"/>  |
 |     [곽병선](https://github.com/kwak-bs)  |   [조성원](https://github.com/johnyejin)  |   [이연주](https://github.com/JSWww)  |   [정소영](https://github.com/soyoung-Jung)  |   [하태린](https://github.com/hataerin)  |
